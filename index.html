@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>End of Support Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🔍 End of Support Status</h1>
+  <p>Search below to find if a device is still supported.</p>
+
+  <label for="vendor">Vendor:</label>
+  <select id="vendor">
+    <option value="cisco">Cisco</option>
+    <option value="fortinet">Fortinet</option>
+    <option value="checkpoint">Check Point</option>
+    <option value="bluecoat">Bluecoat</option>
+  </select>
+
+  <label for="model">Model:</label>
+  <input type="text" id="model" placeholder="E.g., ASA 5506-X" />
+  <button onclick="checkEoL()">Check</button>
+
+  <pre id="result"></pre>
+
+  <script src="fetch_data.js"></script>
+</body>
+</html>

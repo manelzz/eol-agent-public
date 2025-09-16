@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+h1 {
+  color: #005580;
+}
+
+input, select, button {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+pre {
+  background-color: #eee;
+  padding: 1rem;
+  white-space: pre-wrap;
+  border-left: 4px solid #007acc;
+}
